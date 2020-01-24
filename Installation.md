@@ -1,6 +1,6 @@
 # Manual
 
-- git clone or download release archive. Just Bash (and Perl) needed
+- git clone or download release archive. The tools are just some shell scripts
 
 # Packages
 

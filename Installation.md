@@ -1,6 +1,6 @@
 # Manual
 
-- git pull or download release archive. Just Bash (and Perl) needed
+- git clone or download release archive. Just Bash (and Perl) needed
 
 # Packages
 

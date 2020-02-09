@@ -1,3 +1,5 @@
+[![Packaging status](https://repology.org/badge/vertical-allrepos/ssh-tools.svg)](https://repology.org/project/ssh-tools/versions)
+
 ## Installation
 
 ## Manual
